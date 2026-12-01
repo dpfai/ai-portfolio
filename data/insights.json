@@ -1,67 +1,69 @@
 {
   "bottom_performer": {
     "name": "DCA Aggressive",
-    "reason": "-9.72% net return ($19,410 vs $21,500 invested). Main drags: VOO ($-290, -3.2%), SMH ($-800, -24.8%), VGT ($-1000, -10.9%). Strategy: DCA into tech-heavy ETFs (VGT 42.5%, SMH 15%, VOO 42.5%). All positions negative, worst is VOO. Risk: 36.4% vol, 10.8% max drawdown, Sharpe 4.29.",
-    "return_pct": "-9.72%"
+    "reason": "-7.92% net return ($20,258 vs $22,000 invested). Main drags: VOO ($-205, -2.2%), SMH ($-703, -21.3%), VGT ($-834, -8.9%). Strategy: DCA into tech-heavy ETFs (VGT 42.5%, SMH 15%, VOO 42.5%). All positions negative, worst is VOO. Risk: 36.8% vol, 10.8% max drawdown, Sharpe 4.48.",
+    "return_pct": "-7.92%"
   },
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "latest_signals": [
-    "No signals on latest date"
+    "AI Analyst buy AXSM",
+    "AI Analyst buy COST",
+    "AI Analyst buy HD"
   ],
   "metrics": {
     "AI Analyst": {
-      "current_value": "$20,426",
+      "current_value": "$20,820",
       "max_drawdown": "8.1%",
-      "sharpe": "5.71",
-      "total_invested": "$22,000",
-      "total_return": "-7.15%",
+      "sharpe": "5.82",
+      "total_invested": "$22,500",
+      "total_return": "-7.46%",
       "volatility": "29.7%"
     },
     "DCA Aggressive": {
-      "current_value": "$19,410",
+      "current_value": "$20,258",
       "max_drawdown": "10.8%",
-      "sharpe": "4.29",
-      "total_invested": "$21,500",
-      "total_return": "-9.72%",
-      "volatility": "36.4%"
+      "sharpe": "4.48",
+      "total_invested": "$22,000",
+      "total_return": "-7.92%",
+      "volatility": "36.8%"
     },
     "DCA Balanced": {
-      "current_value": "$19,684",
+      "current_value": "$20,506",
       "max_drawdown": "9.7%",
-      "sharpe": "4.58",
-      "total_invested": "$21,500",
-      "total_return": "-8.45%",
-      "volatility": "34.8%"
+      "sharpe": "4.77",
+      "total_invested": "$22,000",
+      "total_return": "-6.79%",
+      "volatility": "35.2%"
     },
     "DCA Conservative": {
-      "current_value": "$20,000",
+      "current_value": "$20,790",
       "max_drawdown": "8.9%",
-      "sharpe": "4.94",
-      "total_invested": "$21,500",
-      "total_return": "-6.98%",
-      "volatility": "33.0%"
+      "sharpe": "5.13",
+      "total_invested": "$22,000",
+      "total_return": "-5.50%",
+      "volatility": "33.4%"
     },
     "Quant AI": {
-      "current_value": "$20,424",
+      "current_value": "$21,217",
       "max_drawdown": "8.7%",
-      "sharpe": "5.12",
-      "total_invested": "$22,000",
-      "total_return": "-7.17%",
-      "volatility": "32.9%"
+      "sharpe": "5.30",
+      "total_invested": "$22,500",
+      "total_return": "-5.70%",
+      "volatility": "33.3%"
     },
     "SPY Benchmark": {
-      "current_value": "$21,332",
+      "current_value": "$22,011",
       "max_drawdown": "7.0%",
-      "sharpe": "6.13",
-      "total_invested": "$22,000",
-      "total_return": "-3.03%",
-      "volatility": "29.5%"
+      "sharpe": "6.30",
+      "total_invested": "$22,500",
+      "total_return": "-2.17%",
+      "volatility": "29.8%"
     }
   },
-  "ranking": "SPY Benchmark (-3.03%) > DCA Conservative (-6.98%) > AI Analyst (-7.15%) > Quant AI (-7.17%) > DCA Balanced (-8.45%) > DCA Aggressive (-9.72%)",
+  "ranking": "SPY Benchmark (-2.17%) > DCA Conservative (-5.50%) > Quant AI (-5.70%) > DCA Balanced (-6.79%) > AI Analyst (-7.46%) > DCA Aggressive (-7.92%)",
   "top_performer": {
     "name": "SPY Benchmark",
-    "reason": "-3.03% net return ($21,332 vs $22,000 invested). Strategy: Passive S&P 500 benchmark. Main drags: SPY ($-668, -3.0%). Risk: 29.5% vol, 7.0% max drawdown, Sharpe 6.13.",
-    "return_pct": "-3.03%"
+    "reason": "-2.17% net return ($22,011 vs $22,500 invested). Strategy: Passive S&P 500 benchmark. Main drags: SPY ($-489, -2.2%). Risk: 29.8% vol, 7.0% max drawdown, Sharpe 6.30.",
+    "return_pct": "-2.17%"
   }
 }
