@@ -10457,9 +10457,9 @@
     "cash_after": 1135.0348352734954,
     "date": "2026-12-15",
     "id": "ql_20261215_VOO_buy",
-    "price": 632.9500122070312,
+    "price": 633.02001953125,
     "reason": "votes bull=2 bear=1; {'ma20_50': -1, 'rsi_30_70': 0, 'bollinger_2std': 1, 'ml_direction': 1}",
-    "shares": 0.5977485390543172,
+    "shares": 0.5976824324945186,
     "source": "quant_learning",
     "strategy": "four_vote_composite",
     "ticker": "VOO"
