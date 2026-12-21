@@ -10476,5 +10476,18 @@
     "source": "spy",
     "strategy": "buy_hold",
     "ticker": "SPY"
+  },
+  {
+    "action": "sell",
+    "amount": 1955.6051620957828,
+    "cash_after": 3090.6399973692783,
+    "date": "2026-12-21",
+    "id": "ql_20261221_VGT_sell",
+    "price": 109.47000122070312,
+    "reason": "votes bull=0 bear=2; {'ma20_50': -1, 'rsi_30_70': 0, 'bollinger_2std': 0, 'ml_direction': -1}",
+    "shares": 17.86430200318602,
+    "source": "quant_learning",
+    "strategy": "four_vote_composite",
+    "ticker": "VGT"
   }
 ]
