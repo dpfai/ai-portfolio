@@ -1,67 +1,69 @@
 {
   "bottom_performer": {
     "name": "AI Analyst",
-    "reason": "-10.10% net return ($21,127 vs $23,500 invested). Top contributors: JNJ (+$141, +4.8%), COST (+$91, +1.2%), OKTA (+$78, +7.9%). Main drags: BAC ($-15, -5.1%), AXP ($-32, -6.4%), AXSM ($-76, -2.6%). Strategy: LLM-based market analysis with selective stock picks. Losses ($-515) exceed gains ($378). Risk: 28.8% vol, 8.1% max drawdown, Sharpe 5.42.",
-    "return_pct": "-10.10%"
+    "reason": "-9.45% net return ($21,733 vs $24,000 invested). Top contributors: COST (+$216, +2.9%), JNJ (+$141, +4.8%), OKTA (+$86, +8.8%). Main drags: BAC ($-17, -5.9%), AXP ($-31, -6.2%), AXSM ($-98, -3.3%). Strategy: LLM-based market analysis with selective stock picks. Losses ($-542) exceed gains ($506). Risk: 29.0% vol, 8.1% max drawdown, Sharpe 5.57.",
+    "return_pct": "-9.45%"
   },
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "latest_signals": [
-    "Quant AI sell VGT"
+    "AI Analyst buy AMZN",
+    "AI Analyst sell INTC",
+    "AI Analyst buy META"
   ],
   "metrics": {
     "AI Analyst": {
-      "current_value": "$21,127",
+      "current_value": "$21,733",
       "max_drawdown": "8.1%",
-      "sharpe": "5.42",
-      "total_invested": "$23,500",
-      "total_return": "-10.10%",
-      "volatility": "28.8%"
+      "sharpe": "5.57",
+      "total_invested": "$24,000",
+      "total_return": "-9.45%",
+      "volatility": "29.0%"
     },
     "DCA Aggressive": {
-      "current_value": "$21,318",
+      "current_value": "$21,460",
       "max_drawdown": "10.8%",
-      "sharpe": "4.29",
-      "total_invested": "$23,000",
-      "total_return": "-7.31%",
-      "volatility": "36.8%"
+      "sharpe": "4.31",
+      "total_invested": "$23,500",
+      "total_return": "-8.68%",
+      "volatility": "36.6%"
     },
     "DCA Balanced": {
-      "current_value": "$21,541",
+      "current_value": "$21,731",
       "max_drawdown": "9.7%",
-      "sharpe": "4.56",
-      "total_invested": "$23,000",
-      "total_return": "-6.35%",
-      "volatility": "35.1%"
+      "sharpe": "4.59",
+      "total_invested": "$23,500",
+      "total_return": "-7.53%",
+      "volatility": "35.0%"
     },
     "DCA Conservative": {
-      "current_value": "$21,788",
+      "current_value": "$22,036",
       "max_drawdown": "8.9%",
-      "sharpe": "4.88",
-      "total_invested": "$23,000",
-      "total_return": "-5.27%",
-      "volatility": "33.3%"
+      "sharpe": "4.93",
+      "total_invested": "$23,500",
+      "total_return": "-6.23%",
+      "volatility": "33.2%"
     },
     "Quant AI": {
-      "current_value": "$22,269",
+      "current_value": "$22,577",
       "max_drawdown": "8.7%",
-      "sharpe": "5.07",
-      "total_invested": "$23,500",
-      "total_return": "-5.24%",
-      "volatility": "33.0%"
+      "sharpe": "5.13",
+      "total_invested": "$24,000",
+      "total_return": "-5.93%",
+      "volatility": "32.9%"
     },
     "SPY Benchmark": {
-      "current_value": "$22,821",
+      "current_value": "$23,235",
       "max_drawdown": "7.0%",
-      "sharpe": "5.93",
-      "total_invested": "$23,500",
-      "total_return": "-2.89%",
+      "sharpe": "6.03",
+      "total_invested": "$24,000",
+      "total_return": "-3.19%",
       "volatility": "29.3%"
     }
   },
-  "ranking": "SPY Benchmark (-2.89%) > Quant AI (-5.24%) > DCA Conservative (-5.27%) > DCA Balanced (-6.35%) > DCA Aggressive (-7.31%) > AI Analyst (-10.10%)",
+  "ranking": "SPY Benchmark (-3.19%) > Quant AI (-5.93%) > DCA Conservative (-6.23%) > DCA Balanced (-7.53%) > DCA Aggressive (-8.68%) > AI Analyst (-9.45%)",
   "top_performer": {
     "name": "SPY Benchmark",
-    "reason": "-2.89% net return ($22,821 vs $23,500 invested). Strategy: Passive S&P 500 benchmark. Main drags: SPY ($-679, -2.9%). Risk: 29.3% vol, 7.0% max drawdown, Sharpe 5.93.",
-    "return_pct": "-2.89%"
+    "reason": "-3.19% net return ($23,235 vs $24,000 invested). Strategy: Passive S&P 500 benchmark. Main drags: SPY ($-765, -3.2%). Risk: 29.3% vol, 7.0% max drawdown, Sharpe 6.03.",
+    "return_pct": "-3.19%"
   }
 }

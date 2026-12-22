@@ -7126,5 +7126,59 @@
     "source": "spy",
     "total_cost": 23500.0,
     "total_value": 22821.376706029587
+  },
+  {
+    "cash": 873.7256515362732,
+    "date": "2026-12-22",
+    "positions_value": 20859.17024046376,
+    "return_pct": -0.09446267116666528,
+    "source": "ai_analyst",
+    "total_cost": 24000.0,
+    "total_value": 21732.895892000033
+  },
+  {
+    "cash": 0.0,
+    "date": "2026-12-22",
+    "positions_value": 21459.844869284927,
+    "return_pct": -0.08681511194532225,
+    "source": "etf_aggressive",
+    "total_cost": 23500.0,
+    "total_value": 21459.844869284927
+  },
+  {
+    "cash": 0.0,
+    "date": "2026-12-22",
+    "positions_value": 21730.977096572817,
+    "return_pct": -0.07527757035860355,
+    "source": "etf_balanced",
+    "total_cost": 23500.0,
+    "total_value": 21730.977096572817
+  },
+  {
+    "cash": 0.0,
+    "date": "2026-12-22",
+    "positions_value": 22036.339954069,
+    "return_pct": -0.06228340620982976,
+    "source": "etf_conservative",
+    "total_cost": 23500.0,
+    "total_value": 22036.339954069
+  },
+  {
+    "cash": 3590.6399973692787,
+    "date": "2026-12-22",
+    "positions_value": 18986.0540605417,
+    "return_pct": -0.059304414253709185,
+    "source": "quant_learning",
+    "total_cost": 24000.0,
+    "total_value": 22576.69405791098
+  },
+  {
+    "cash": 0.0,
+    "date": "2026-12-22",
+    "positions_value": 23234.644731641398,
+    "return_pct": -0.03188980284827509,
+    "source": "spy",
+    "total_cost": 24000.0,
+    "total_value": 23234.644731641398
   }
 ]
