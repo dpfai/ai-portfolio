@@ -10671,5 +10671,18 @@
     "source": "quant_learning",
     "strategy": "four_vote_composite",
     "ticker": "VGT"
+  },
+  {
+    "action": "sell",
+    "amount": 485.5517338983483,
+    "cash_after": 5048.992329561635,
+    "date": "2026-12-28",
+    "id": "ql_20261228_VGT_sell",
+    "price": 108.72000122070312,
+    "reason": "votes bull=0 bear=2; {'ma20_50': -1, 'rsi_30_70': 0, 'bollinger_2std': 0, 'ml_direction': -1}",
+    "shares": 4.466075500796505,
+    "source": "quant_learning",
+    "strategy": "four_vote_composite",
+    "ticker": "VGT"
   }
 ]
