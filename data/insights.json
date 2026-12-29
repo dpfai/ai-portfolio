@@ -1,67 +1,69 @@
 {
   "bottom_performer": {
     "name": "AI Analyst",
-    "reason": "-8.76% net return ($21,898 vs $24,000 invested). Top contributors: COST (+$255, +3.4%), JNJ (+$197, +6.8%), OKTA (+$110, +11.2%). Main drags: BAC ($-13, -4.5%), AXP ($-21, -4.1%), HD ($-98, -4.9%). Strategy: LLM-based market analysis with selective stock picks. Risk: 28.7% vol, 8.1% max drawdown, Sharpe 5.55.",
-    "return_pct": "-8.76%"
+    "reason": "-8.37% net return ($22,449 vs $24,500 invested). Top contributors: COST (+$282, +3.7%), JNJ (+$205, +7.0%), OKTA (+$164, +16.2%). Main drags: BAC ($-14, -4.6%), AXP ($-22, -4.4%), HD ($-105, -5.2%). Strategy: LLM-based market analysis with selective stock picks. Risk: 28.8% vol, 8.1% max drawdown, Sharpe 5.68.",
+    "return_pct": "-8.37%"
   },
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "latest_signals": [
-    "Quant AI sell VGT"
+    "AI Analyst buy AMD",
+    "AI Analyst buy AMZN",
+    "AI Analyst buy COST"
   ],
   "metrics": {
     "AI Analyst": {
-      "current_value": "$21,898",
+      "current_value": "$22,449",
       "max_drawdown": "8.1%",
-      "sharpe": "5.55",
-      "total_invested": "$24,000",
-      "total_return": "-8.76%",
-      "volatility": "28.7%"
+      "sharpe": "5.68",
+      "total_invested": "$24,500",
+      "total_return": "-8.37%",
+      "volatility": "28.8%"
     },
     "DCA Aggressive": {
-      "current_value": "$21,778",
+      "current_value": "$22,147",
       "max_drawdown": "10.8%",
-      "sharpe": "4.34",
-      "total_invested": "$23,500",
-      "total_return": "-7.33%",
-      "volatility": "36.3%"
+      "sharpe": "4.41",
+      "total_invested": "$24,000",
+      "total_return": "-7.72%",
+      "volatility": "36.2%"
     },
     "DCA Balanced": {
-      "current_value": "$22,048",
+      "current_value": "$22,431",
       "max_drawdown": "9.7%",
-      "sharpe": "4.62",
-      "total_invested": "$23,500",
-      "total_return": "-6.18%",
+      "sharpe": "4.69",
+      "total_invested": "$24,000",
+      "total_return": "-6.54%",
       "volatility": "34.6%"
     },
     "DCA Conservative": {
-      "current_value": "$22,353",
+      "current_value": "$22,749",
       "max_drawdown": "8.9%",
-      "sharpe": "4.96",
-      "total_invested": "$23,500",
-      "total_return": "-4.88%",
-      "volatility": "32.9%"
+      "sharpe": "5.04",
+      "total_invested": "$24,000",
+      "total_return": "-5.21%",
+      "volatility": "32.8%"
     },
     "Quant AI": {
-      "current_value": "$22,847",
+      "current_value": "$23,262",
       "max_drawdown": "8.7%",
-      "sharpe": "5.15",
-      "total_invested": "$24,000",
-      "total_return": "-4.80%",
-      "volatility": "32.6%"
+      "sharpe": "5.23",
+      "total_invested": "$24,500",
+      "total_return": "-5.05%",
+      "volatility": "32.5%"
     },
     "SPY Benchmark": {
-      "current_value": "$23,550",
+      "current_value": "$23,976",
       "max_drawdown": "7.0%",
-      "sharpe": "6.05",
-      "total_invested": "$24,000",
-      "total_return": "-1.88%",
+      "sharpe": "6.14",
+      "total_invested": "$24,500",
+      "total_return": "-2.14%",
       "volatility": "29.0%"
     }
   },
-  "ranking": "SPY Benchmark (-1.88%) > Quant AI (-4.80%) > DCA Conservative (-4.88%) > DCA Balanced (-6.18%) > DCA Aggressive (-7.33%) > AI Analyst (-8.76%)",
+  "ranking": "SPY Benchmark (-2.14%) > Quant AI (-5.05%) > DCA Conservative (-5.21%) > DCA Balanced (-6.54%) > DCA Aggressive (-7.72%) > AI Analyst (-8.37%)",
   "top_performer": {
     "name": "SPY Benchmark",
-    "reason": "-1.88% net return ($23,550 vs $24,000 invested). Strategy: Passive S&P 500 benchmark. Main drags: SPY ($-450, -1.9%). Risk: 29.0% vol, 7.0% max drawdown, Sharpe 6.05.",
-    "return_pct": "-1.88%"
+    "reason": "-2.14% net return ($23,976 vs $24,500 invested). Strategy: Passive S&P 500 benchmark. Main drags: SPY ($-524, -2.1%). Risk: 29.0% vol, 7.0% max drawdown, Sharpe 6.14.",
+    "return_pct": "-2.14%"
   }
 }
